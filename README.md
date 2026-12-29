@@ -12,6 +12,9 @@ replacement for the official material.
   ask for two numbers, add them, and display the result.
 - A computer's processor executes machine instructions. Programming languages
   let people express instructions in a more readable form.
+- Natural languages are used for human communication; programming languages
+  provide precise instructions for computers. An instruction list is the
+  complete set of commands in a sequence.
 - A language has an **alphabet** (allowed symbols), **lexis** (valid words or
   tokens), **syntax** (rules for combining them), and **semantics** (meaning).
   Valid syntax alone does not guarantee that a program does what you intended.
@@ -24,8 +27,9 @@ replacement for the official material.
 
 Python is a high-level, general-purpose programming language designed with
 readability in mind. It is used for tasks such as automation, web development,
-and data analysis. Guido van Rossum created Python; its first public release was
-in 1991. Python is open source and available on multiple operating systems.
+and data analysis. Guido van Rossum created Python and named it after Monty
+Python's Flying Circus; its first public release was in 1991. Python is open
+source and available on multiple operating systems.
 
 The **language** is the specification; an **implementation** runs programs
 written in it. CPython is the standard and most widely used implementation.
@@ -64,6 +68,10 @@ Python input. To try it, run `python3` (or `py -3` on Windows), enter
 `print("Hello, Python!")` at the `>>>` prompt, then enter `exit()` to leave.
 Do not type `>>>` itself. A script such as `examples/hello.py` stores code in a
 file so it can be run again.
+
+**IDLE** (Integrated Development and Learning Environment) is a Python
+development environment. A **debugger** lets you run code step by step and
+inspect its execution.
 
 ## Practice
 
